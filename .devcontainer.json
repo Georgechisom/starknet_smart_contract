@@ -1,0 +1,9 @@
+{
+  "name": "Starknet Basecamp",
+  "image": "starnetfoundation/starknet-basecamp:2.12.0",
+  "customizations": {
+    "vscode": {
+      "extensions": ["starkWare.cairo1", "tamasfe.even.better.toml"]
+    }
+  }
+}
